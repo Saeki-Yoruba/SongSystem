@@ -1,0 +1,192 @@
+{
+    "rounds": {
+        "1": {
+            "front": {
+                "energy_target": 1.4,
+                "tag_bonus": {
+                    "經典名曲": 7,
+                    "王道 / 少年漫": 4
+                },
+                "weights": {
+                    "interval": 1.2,
+                    "frequency": 1.1,
+                    "producer": 1.2,
+                    "tag_energy": 2.2,
+                    "scene_energy": 0.9,
+                    "historical": 1.6
+                }
+            },
+            "mid": {
+                "energy_target": 0.4,
+                "tag_bonus": {
+                    "搞笑": 4,
+                    "J-pop 人氣曲": 5
+                },
+                "weights": {
+                    "interval": 1.7,
+                    "frequency": 1.0,
+                    "producer": 0.8,
+                    "tag_energy": 1.5,
+                    "scene_energy": 1.3,
+                    "historical": 1.0
+                }
+            },
+            "end": {
+                "energy_target": 0.7,
+                "tag_bonus": {
+                    "午餐": 10,
+                    "美食": 6
+                },
+                "weights": {
+                    "interval": 1.4,
+                    "frequency": 1.3,
+                    "producer": 1.0,
+                    "tag_energy": 2.8,
+                    "scene_energy": 1.1,
+                    "historical": 1.4
+                }
+            }
+        },
+        "2": {
+            "front": {
+                "energy_target": 0.5,
+                "tag_bonus": {
+                    "異世界 / 轉生": 5,
+                    "聲優 / 角色": 4
+                },
+                "weights": {
+                    "interval": 1.2,
+                    "frequency": 1.0,
+                    "producer": 1.0,
+                    "tag_energy": 2.5,
+                    "scene_energy": 1.2,
+                    "historical": 1.4
+                }
+            },
+            "mid": {
+                "energy_target": -1.2,
+                "tag_bonus": {
+                    "輕快曲風": 2,
+                    "胃痛致鬱": 3
+                },
+                "weights": {
+                    "interval": 1.6,
+                    "frequency": 1.4,
+                    "producer": 0.7,
+                    "tag_energy": 1.9,
+                    "scene_energy": 1.6,
+                    "historical": 0.8
+                }
+            },
+            "end": {
+                "energy_target": -0.4,
+                "tag_bonus": {
+                    "音樂 / 樂團": 3
+                },
+                "weights": {
+                    "interval": 1.6,
+                    "frequency": 1.5,
+                    "producer": 1.0,
+                    "tag_energy": 2.5,
+                    "scene_energy": 1.6,
+                    "historical": 0.9
+                }
+            }
+        },
+        "3": {
+            "front": {
+                "energy_target": 0.4,
+                "tag_bonus": {
+                    "冒險奇幻": 4,
+                    "一般搖滾": 4
+                },
+                "weights": {
+                    "interval": 1.5,
+                    "frequency": 1.6,
+                    "producer": 1.0,
+                    "tag_energy": 3.0,
+                    "scene_energy": 1.5,
+                    "historical": 1.0
+                }
+            },
+            "mid": {
+                "energy_target": 0.2,
+                "tag_bonus": {
+                    "戀愛喜劇": 10,
+                    "黑暗奇幻": 4
+                },
+                "weights": {
+                    "interval": 1.5,
+                    "frequency": 1.1,
+                    "producer": 0.4,
+                    "tag_energy": 2.5,
+                    "scene_energy": 1.4,
+                    "historical": 0.6
+                }
+            },
+            "end": {
+                "energy_target": 1.4,
+                "tag_bonus": {
+                    "動作": 3,
+                    "喉嚨破壞者": 5
+                },
+                "weights": {
+                    "interval": 1.2,
+                    "frequency": 0.8,
+                    "producer": 0.5,
+                    "tag_energy": 3.0,
+                    "scene_energy": 1.2,
+                    "historical": 1.5
+                }
+            }
+        }
+    },
+    "global": {
+        "frequency_score": {
+            "0": -100,
+            "1-2": 16,
+            "3-5": 9,
+            "6+": -5
+        },
+        "interval_score": {
+            "1-2": -4,
+            "3-6": 16,
+            "7-10": 12,
+            "11+": -10
+        },
+        "historical_bonus": {
+            "same_round": 4,
+            "same_segment": 8
+        },
+        "limits": {
+            "energy_min": -2,
+            "energy_max": 2
+        },
+        "module_cap": {
+            "frequency": {
+                "min": -40,
+                "max": 16
+            },
+            "interval": {
+                "min": -10,
+                "max": 16
+            },
+            "producer": {
+                "min": 0,
+                "max": 10
+            },
+            "tag_energy": {
+                "min": -5,
+                "max": 20
+            },
+            "scene_energy": {
+                "min": -5,
+                "max": 13
+            },
+            "historical": {
+                "min": 0,
+                "max": 25
+            }
+        }
+    }
+}

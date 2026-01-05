@@ -1,0 +1,58 @@
+/* =============================
+   🌙 DataTable 深色主題（全域）
+   ============================= */
+
+/* 深色表格內文字 */
+.table-dark {
+    color: #ddd !important;
+    background-color: #1e1e1e !important;
+}
+
+/* =============================
+   🔍 搜尋欄 + Label
+   ============================= */
+
+/* 搜尋「文字」變亮白 */
+.dataTables_wrapper .dataTables_filter label {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+/* 搜尋輸入框 */
+.dataTables_wrapper .dataTables_filter input {
+    background: #222 !important;
+    color: #fff !important;
+    border: 1px solid #444 !important;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+/* =============================
+   📋 表格欄位 Divider 更深
+   ============================= */
+.table-dark td,
+.table-dark th {
+    border-color: #444 !important;
+}
+
+/* =============================
+   🧭 DataTable 上方控制列
+   ============================= */
+.datatable-top {
+    color: #fff !important;
+}
+
+/* =============================
+   🌟 DataTable 整列可點擊
+   ============================= */
+
+/* 游標變 pointer */
+table.dataTable tbody tr.clickable-row {
+    cursor: pointer !important;
+}
+
+/* hover 效果（整列浮起） */
+table.dataTable tbody tr.clickable-row:hover {
+    background-color: #333 !important;
+    transition: background-color 0.15s ease;
+}

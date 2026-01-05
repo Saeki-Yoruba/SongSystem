@@ -1,0 +1,142 @@
+/* =============================
+   🌙 全站深色主題 Base Layout
+   ============================= */
+
+/* 整個頁面背景 */
+body {
+    background: #1a1a1a !important;
+    color: #e6e6e6 !important;
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+/* 全站基本文字顏色 */
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+span,
+div {
+    color: #e6e6e6;
+}
+
+/* bootstrap card 深色化 */
+.card,
+.modal-content {
+    background: #222 !important;
+    color: #e6e6e6 !important;
+    border: 1px solid #333;
+}
+
+/* 分隔線變深色 */
+hr {
+    border-color: #444;
+}
+
+/* 超連結（預設） */
+a {
+    color: #59aaff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #88c3ff;
+    text-decoration: underline;
+}
+
+/* input 深色化 */
+input,
+textarea,
+select {
+    background: #2a2a2a !important;
+    color: #fff !important;
+    border: 1px solid #555 !important;
+}
+
+/* Deep Dark Button 視覺一致 */
+.btn-dark,
+.btn-outline-light {
+    border-color: #777;
+}
+
+.btn-dark:hover,
+.btn-outline-light:hover {
+    background: #333 !important;
+}
+
+/* Navbar 深色化 */
+.navbar {
+    background: #121212 !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+.navbar a {
+    color: #ddd !important;
+}
+
+.navbar a:hover {
+    color: #fff !important;
+}
+
+/* section 容器（像你的 SongDetail 卡片） */
+.section-panel {
+    background: #222;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #333;
+}
+
+/* =============================
+   🌙 DataTable 深色整合
+   ============================= */
+.dataTables_wrapper .dataTables_filter label {
+    color: #fff !important;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    background: #222 !important;
+    color: #fff !important;
+    border: 1px solid #444 !important;
+    padding: 6px 10px;
+}
+
+/* 分頁按鈕深色 */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    background: #2a2a2a !important;
+    color: #eee !important;
+    border: 1px solid #444 !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #3a3a3a !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: #0d6efd !important;
+    border-color: #0d6efd !important;
+    color: #fff !important;
+}
+
+/* 下方每頁筆數選擇器 */
+.dataTables_length select {
+    background: #222 !important;
+    color: #fff !important;
+    border: 1px solid #444 !important;
+}
+
+/* 整列可點擊（整合） */
+table.dataTable tbody tr.clickable-row {
+    cursor: pointer !important;
+}
+
+table.dataTable tbody tr.clickable-row:hover {
+    background-color: #333 !important;
+}
+
+.swal2-toast-popup-dark {
+    background: #222 !important;
+    color: #eee !important;
+    border: 1px solid #444 !important;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
